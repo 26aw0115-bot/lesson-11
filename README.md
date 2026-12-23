@@ -10,6 +10,9 @@ WebアプリケーションI 第11回の教材です。冬休みは、このREAD
 
 ## はじめに（1回だけ）
 
+0. 名前とメールが公開されないように、GitHub の Settings を確かめます。
+    - Emails：「Keep my email addresses private」と「Block command line pushes that expose my email」をオンにします。
+    - Public profile：Name に本名が入っていたら、ニックネームに変えるか、空にします。GitHub 上で作られる commit に、この名前が入ります。
 1. GitHub で **Use this template → Create a new repository** を選びます。Fork は使いません。
 2. 名前は英小文字とハイフン（例：`book-log`）、公開範囲は Public にします。
 3. できた自分のリポジトリを clone して、Antigravity IDE でフォルダーを開きます。
@@ -108,6 +111,8 @@ docs/plan.md と AGENTS.md を読んでください。
 | push でサインインを求められる | ブラウザで許可する |
 | main のまま作業していた（commit 前） | 左下の `main` → Create new branch…。変更はそのまま移る |
 | Compare & pull request が出ない | Pull requests → New pull request → compare で自分のブランチを選ぶ |
+| 「Try the new pull requests Overview page!」と出る | Not now を押す |
+| Merge のときに、自分のメールが表示される | 押さずに Cancel。Settings → Emails で「Keep my email addresses private」をオンにして、ページを開き直す |
 | PRの送り先が先生のリポジトリになる | Fork している。Use this template で作り直す |
 | マージしたのに、コードが古い | 左下を `main` に切り替えて、丸い矢印を押す |
 | ＋を取り消したい | Staged Changes の － を押す。変更は残る |
